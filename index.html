@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* 1. Reset the page to be a black void */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        /* 2. Create a "Viewing Window" */
+        .portal-window {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden; /* This hides the Canva tabs that we push out */
+        }
+
+        /* 3. The "Stretched" Iframe */
+        .portal-iframe {
+            position: absolute;
+            
+            /* Pushes the top Canva bar (tabs/home) OFF the top of the screen */
+            top: -10%; 
+            
+            /* Pushes the bottom Canva logo/controls OFF the bottom */
+            height: 120%; 
+            
+            /* Pushes the sidebars/menus OFF the sides */
+            left: -5%;
+            width: 110%;
+
+            border: none;
+            pointer-events: auto; /* Keeps the Canva design interactive */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-window">
+        <iframe 
+            class="portal-iframe"
+            src="<div style="position: relative; width: 100%; height: 0; padding-top: 177.7778%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAHFhVqc4nw/npT2vBlqXZzAUZHo2hPagg/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHFhVqc4nw&#x2F;npT2vBlqXZzAUZHo2hPagg&#x2F;watch?utm_content=DAHFhVqc4nw&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">हो, "तेरा पिया इतना हसीं कैसे?"</a> by Shailly " 
+            allowfullscreen="allowfullscreen" 
+            allow="fullscreen">
+        </iframe>
+    </div>
+
+</body>
+</html>
